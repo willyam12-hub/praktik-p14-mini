@@ -10,7 +10,7 @@ function hitungIpk(nilai) {
     totalMutu += BOBOT[n.huruf] * n.sks;
     totalSks += n.sks;
   }
-  const ipk = totalMutu / nilai.length;
+  const ipk = totalMutu / totalSks;
   return Math.round(ipk * 100) / 100;
 }
 
